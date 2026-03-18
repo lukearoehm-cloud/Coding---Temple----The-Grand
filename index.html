@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Grand | Live Music in Montgomery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo-wrapper">
+          <h1>The Grand</h1>
+          <p class="tagline">Downtown Montgomery's spot for real live music</p>
+        </div>
+
+        <nav>
+          <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="events.html">Shows & Tickets</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content container">
+          <h2>Something Real</h2>
+          <p>
+            We're talking sweaty crowds, loud guitars, late nights, and the kind
+            of music that hits you in the chest. Whether you're into indie rock,
+            jazz, or something in between
+          </p>
+          <a href="events.html" class="btn btn-big">Calendar</a>
+        </div>
+        <img
+          src="https://images.pexels.com/photos/167636/pexels-photo-167636.jpeg"
+          alt="Band on stage"
+          class="hero-bg"
+        />
+      </section>
+
+      <section class="featured container">
+        <h2>What's Coming Up</h2>
+
+        <div class="events-grid">
+          <div class="event">
+            <img src="RealFriends.jpg" alt="Real Friends band" />
+            <div class="event-details">
+              <h3>Real Friends</h3>
+              <p class="alert">
+                Almost sold out already .. local band opening + some touring
+                weirdos.
+              </p>
+              <p>Intimate room, loud as hell. Black Box vibes.</p>
+              <div class="price-line">
+                <span class="price">Starts at $30</span>
+                <a href="events.html" class="btn btn-small">Snag a Spot</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <img
+              src="https://images.pexels.com/photos/9419224/pexels-photo-9419224.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+              alt="Jazz band"
+            />
+            <div class="event-details">
+              <h3>Jazz & Groove Night</h3>
+              <p>Tribute to the legends. Bring your dancing shoes</p>
+              <div class="price-line">
+                <span class="price">From $40</span>
+                <a href="events.html" class="btn btn-small">Get Tickets</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="events.html" class="more-link">See the full lineup</a>
+      </section>
+
+      <section id="contact" class="contact">
+        <div class="container">
+          <h2>Hit Us Up</h2>
+          <p>Booking? Questions? Just wanna say you enjoed the last show?</p>
+
+          <form action="/submit-form" method="post" class="contact-form">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="What's your name?"
+                required
+              />
+            </div>
+
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="what's your email?"
+                required
+              />
+            </div>
+
+            <div class="form-row full">
+              <label for="message">What's on your mind?</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="What's on your mind?"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-submit">Send It</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>2026 The Grand Montgomery AL All rights reserved</p>
+        <ul class="social">
+          <li>
+            <a href="https://instagram.com/thegrand_mgm" target="_blank"
+              >Instagram</a
+            >
+          </li>
+          <li>
+            <a href="https://facebook.com/thegrandmontgomery" target="_blank"
+              >Facebook</a
+            >
+          </li>
+          <li><a href="https://x.com/thegrand_mgm" target="_blank">X</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
